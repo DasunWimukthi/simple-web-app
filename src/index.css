@@ -311,6 +311,45 @@ a {
   margin: 0.25rem 0 0;
 }
 
+/* Chaos Gods Grid */
+.gods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.god-card {
+  border-top: 2px solid var(--god-accent, var(--gold));
+}
+
+.god-card:hover {
+  border-color: var(--god-accent, var(--gold));
+}
+
+.god-badge {
+  color: var(--god-accent, var(--gold-bright));
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.god-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--god-accent, var(--gold));
+  margin: 0;
+}
+
+.god-domain {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+.god-modal {
+  border-color: var(--god-accent, var(--gold));
+}
+
 /* Timeline */
 .timeline-list {
   display: grid;

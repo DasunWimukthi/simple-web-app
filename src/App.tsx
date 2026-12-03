@@ -1,5 +1,12 @@
 import { useState } from 'react'
-import { FACTIONS, TIMELINE, type Allegiance, type Faction } from './data/factions'
+import {
+  CHAOS_GODS,
+  FACTIONS,
+  TIMELINE,
+  type Allegiance,
+  type ChaosGod,
+  type Faction,
+} from './data/factions'
 
 const FILTERS: Array<'All' | Allegiance> = ['All', 'Imperium', 'Chaos', 'Xenos']
 
@@ -17,6 +24,7 @@ function AquilaMark() {
 export default function App() {
   const [filter, setFilter] = useState<'All' | Allegiance>('All')
   const [selectedFaction, setSelectedFaction] = useState<Faction | null>(null)
+  const [selectedGod, setSelectedGod] = useState<ChaosGod | null>(null)
 
   const visibleFactions =
     filter === 'All' ? FACTIONS : FACTIONS.filter((f) => f.allegiance === filter)
@@ -30,6 +38,7 @@ export default function App() {
         </a>
         <nav className="nav-links" aria-label="Primary">
           <a href="#factions">Factions</a>
+          <a href="#chaos-gods">Chaos Gods</a>
           <a href="#timeline">Timeline</a>
         </nav>
       </header>
@@ -99,6 +108,38 @@ export default function App() {
           </div>
         </section>
 
+        <section className="section" id="chaos-gods">
+          <div className="section-header">
+            <div>
+              <span className="eyebrow">The Immaterium // Ruinous Powers</span>
+              <h2>Gods of Chaos</h2>
+            </div>
+          </div>
+
+          <div className="gods-grid">
+            {CHAOS_GODS.map((god) => (
+              <button
+                key={god.id}
+                type="button"
+                className="faction-card god-card"
+                style={{ '--god-accent': god.accent } as React.CSSProperties}
+                onClick={() => setSelectedGod(god)}
+              >
+                <div className="card-image-wrap">
+                  <img src={god.image} alt={`${god.name} — ${god.title}`} loading="lazy" />
+                  <span className="badge god-badge">Sacred {god.sacredNumber}</span>
+                </div>
+                <div className="card-body">
+                  <h3>{god.name}</h3>
+                  <p className="god-title">{god.title}</p>
+                  <p className="god-domain">{god.domain}</p>
+                  <p className="card-summary">{god.summary}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </section>
+
         <section className="section" id="timeline">
           <div className="section-header">
             <div>
@@ -150,6 +191,50 @@ export default function App() {
               </div>
               <p className="card-motto">“{selectedFaction.motto}”</p>
               <p className="modal-lore">{selectedFaction.lore}</p>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {selectedGod && (
+        <div
+          className="modal-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="god-modal-title"
+          onClick={() => setSelectedGod(null)}
+        >
+          <div
+            className="modal-panel god-modal"
+            style={{ '--god-accent': selectedGod.accent } as React.CSSProperties}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={selectedGod.image}
+              alt={`${selectedGod.name} — ${selectedGod.title}`}
+              className="modal-image"
+            />
+            <div className="modal-content">
+              <div className="modal-top">
+                <div>
+                  <span className="eyebrow">
+                    {selectedGod.realm} // Sacred Number {selectedGod.sacredNumber}
+                  </span>
+                  <h3 id="god-modal-title">
+                    {selectedGod.name} — {selectedGod.title}
+                  </h3>
+                </div>
+                <button
+                  type="button"
+                  className="close-btn"
+                  aria-label="Close Chaos God details"
+                  onClick={() => setSelectedGod(null)}
+                >
+                  ×
+                </button>
+              </div>
+              <p className="god-domain">{selectedGod.domain}</p>
+              <p className="modal-lore">{selectedGod.lore}</p>
             </div>
           </div>
         </div>
