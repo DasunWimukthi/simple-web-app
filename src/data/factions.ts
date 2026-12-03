@@ -99,3 +99,68 @@ export const TIMELINE: TimelineEra[] = [
       'The Great Rift tears the galaxy in two. Returned Primarch Roboute Guilliman launches the Indomitus Crusade to hold back the encroaching dark.',
   },
 ]
+
+export interface ChaosGod {
+  id: string
+  name: string
+  title: string
+  domain: string
+  realm: string
+  sacredNumber: string
+  accent: string
+  summary: string
+  lore: string
+  image: string
+}
+
+export const CHAOS_GODS: ChaosGod[] = [
+  {
+    id: 'khorne',
+    name: 'Khorne',
+    title: 'The Blood God',
+    domain: 'War, Wrath & Martial Honor',
+    realm: 'The Brass Citadel',
+    sacredNumber: 'VIII',
+    accent: '#dc2626',
+    summary: 'Lord of Battle and Skulls, fueled by every act of rage and bloodshed across the galaxy.',
+    lore: 'Seated atop a mountain of skulls within the Brass Citadel, Khorne despises sorcery and cowardice alike. His berserkers—chief among them the World Eaters—charge into battle chanting "Blood for the Blood God! Skulls for the Skull Throne!"',
+    image: '/images/chaos-khorne.jpg',
+  },
+  {
+    id: 'tzeentch',
+    name: 'Tzeentch',
+    title: 'Architect of Fate',
+    domain: 'Change, Sorcery & Ambition',
+    realm: 'The Crystal Labyrinth',
+    sacredNumber: 'IX',
+    accent: '#38bdf8',
+    summary: 'Master of Warp-craft and endless schemes, weaving destinies across past, present, and future.',
+    lore: 'From the shifting spires of the Crystal Labyrinth, Tzeentch watches every mortal ambition unfold. His Thousand Sons sorcerers trade sanity and flesh for forbidden arcane mastery, forever chasing the next grand design.',
+    image: '/images/chaos-tzeentch.jpg',
+  },
+  {
+    id: 'nurgle',
+    name: 'Nurgle',
+    title: 'Lord of Decay',
+    domain: 'Pestilence, Entropy & Rebirth',
+    realm: 'The Garden of Nurgle',
+    sacredNumber: 'VII',
+    accent: '#4ade80',
+    summary: 'The Plaguefather who embraces inevitable rot, granting his followers resilience beyond mortal pain.',
+    lore: 'Within his festering Garden, Grandfather Nurgle brews joyous plagues of endless variety. The Death Guard march in his name, bloated and unyielding, spreading both contagion and dark paternal mercy.',
+    image: '/images/chaos-nurgle.jpg',
+  },
+  {
+    id: 'slaanesh',
+    name: 'Slaanesh',
+    title: 'The Prince of Pleasure',
+    domain: 'Excess, Perfection & Obsession',
+    realm: 'The Palace of Slaanesh',
+    sacredNumber: 'VI',
+    accent: '#d946ef',
+    summary: 'She Who Thirsts—born from the Fall of the Aeldari, incarnating every extreme of sensation, pride, and desire.',
+    lore: 'Youngest yet most seductive of the Ruinous Powers, Slaanesh rules six concentric circles of temptation within the Palace of Pleasure. Driven by an insatiable hunger for perfection and sensory excess, the Dark Prince commands the Emperor’s Children and lures mortals into ruin through pride, artistry, and obsession.',
+    image: '/images/chaos-slaanesh.jpg',
+  },
+]
+
