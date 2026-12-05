@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import {
   CHAOS_GODS,
+  EMPEROR_LORE,
   FACTIONS,
   TIMELINE,
   type Allegiance,
@@ -37,6 +38,7 @@ export default function App() {
           <span>IMPERIUM ARCHIVES</span>
         </a>
         <nav className="nav-links" aria-label="Primary">
+          <a href="#emperor">Emperor</a>
           <a href="#factions">Factions</a>
           <a href="#chaos-gods">Chaos Gods</a>
           <a href="#timeline">Timeline</a>
@@ -61,6 +63,40 @@ export default function App() {
             <a href="#factions" className="btn-primary">
               Explore Factions
             </a>
+          </div>
+        </section>
+
+        <section className="section" id="emperor">
+          <div className="section-header">
+            <div>
+              <span className="eyebrow">{EMPEROR_LORE.eyebrow}</span>
+              <h2>{EMPEROR_LORE.name}</h2>
+            </div>
+          </div>
+
+          <div className="emperor-layout">
+            <div className="emperor-media">
+              <img
+                src={EMPEROR_LORE.image}
+                alt="The Emperor of Mankind enthroned upon the Golden Throne on Holy Terra"
+                loading="lazy"
+              />
+            </div>
+            <div className="emperor-body">
+              <p className="emperor-titles">{EMPEROR_LORE.title}</p>
+              <blockquote className="emperor-quote">{EMPEROR_LORE.quote}</blockquote>
+              <p className="emperor-summary">{EMPEROR_LORE.summary}</p>
+              <p className="emperor-lore">{EMPEROR_LORE.lore}</p>
+
+              <div className="emperor-pillars">
+                {EMPEROR_LORE.pillars.map((pillar) => (
+                  <div key={pillar.label} className="pillar-card">
+                    <h3>{pillar.label}</h3>
+                    <p>{pillar.detail}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
