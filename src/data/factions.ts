@@ -195,4 +195,35 @@ export const EMPEROR_LORE = {
   ] satisfies EmperorPillar[],
 }
 
+export const FALL_OF_AELDARI_POST = {
+  eyebrow: 'Lexicanum // M30 Cataclysm',
+  title: 'How the Aeldari Birthed Slaanesh',
+  subtitle: 'The Fall of an Empire & the Birth of She Who Thirsts',
+  paragraphs: [
+    'At the height of their power, the Aeldari ruled the galaxy without rival. Freed from toil, war, and even death—for their souls could simply be reborn—an entire civilization was left with nothing left to conquer except sensation itself.',
+    'Over millennia, boredom curdled into decadence. Across their core worlds, Aeldari society abandoned restraint for ever-more extreme pursuits of pleasure, vanity, cruelty, and artistic obsession. Every desire was indulged; every taboo was shattered.',
+    'What the Aeldari forgot was that they are a profoundly psychic race. Every surge of pride, euphoria, and depravity echoed directly into the Immaterium. Across thousands of years, those trillions of twisted emotions coalesced in the dark between dimensions, slowly gestating into a single, ravenous consciousness.',
+    'In the 30th Millennium, that god finally awoke. With a psychic birth-scream that tore reality apart, Slaanesh—the Prince of Pleasure—burst into existence, obliterating the heart of the Aeldari Empire, consuming billions of souls, and carving the Eye of Terror into realspace.',
+  ],
+  survivors: [
+    {
+      name: 'Craftworld Aeldari',
+      detail:
+        'Fled aboard continent-sized ark-ships before the end and now bind themselves to rigid Paths and Spirit Stones.',
+    },
+    {
+      name: 'Exodites',
+      detail:
+        'Abandoned the core worlds early for harsh frontier planets, living in harmony with ancient World Spirits.',
+    },
+    {
+      name: 'Drukhari',
+      detail:
+        'Survived deep inside the Webway city of Commorragh—yet must feed on the suffering of others to stave off Slaanesh.',
+    },
+  ],
+  closing: 'Slaanesh was not an alien invader. It was the Aeldari’s own reflection, made immortal.',
+}
+
+
 
