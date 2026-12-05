@@ -164,3 +164,35 @@ export const CHAOS_GODS: ChaosGod[] = [
   },
 ]
 
+export interface EmperorPillar {
+  label: string
+  detail: string
+}
+
+export const EMPEROR_LORE = {
+  eyebrow: 'Terra // Sanctum Imperialis',
+  name: 'The Emperor of Mankind',
+  title: 'Master of Mankind · Lord of the Imperium · The Undying God',
+  quote: '“He who stands upon the Golden Throne, whose light pierces the Warp and holds back the dark.”',
+  summary:
+    'The immortal psyker-lord who united humanity from the ashes of Old Night, forged the Primarchs and Space Marine Legions, and now endures in eternal agony atop the Golden Throne to keep the Imperium alive.',
+  lore:
+    'Mortally wounded by his favored son Horus at the climax of the Horus Heresy, the Emperor was interred within the arcane life-support engines of the Golden Throne beneath the Imperial Palace on Holy Terra. For ten thousand years, His shattered body has remained suspended between life and death—sustaining the psychic beacon of the Astronomican, sealing the shattered Webway gate beneath Terra, and warding humanity’s soul against the Ruinous Powers of Chaos.',
+  image: '/images/emperor-mankind.jpg',
+  pillars: [
+    {
+      label: 'The Golden Throne',
+      detail: 'Ancient arcane apparatus preserving His lingering spark of life beneath Holy Terra.',
+    },
+    {
+      label: 'The Astronomican',
+      detail: 'A psychic lighthouse projected across the Warp, guiding Imperial voidships between the stars.',
+    },
+    {
+      label: 'The Imperial Creed',
+      detail: 'Though He once forbade worship, billions across a million worlds revere Him as the God-Emperor.',
+    },
+  ] satisfies EmperorPillar[],
+}
+
+
