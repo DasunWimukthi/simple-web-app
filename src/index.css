@@ -441,6 +441,55 @@ a {
   }
 }
 
+/* Lore Post */
+.lore-post {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 2px solid #d946ef;
+  border-radius: 3px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lore-post-subtitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: #e879f9;
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+.lore-post-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.lore-post-body p {
+  margin: 0;
+  color: #d4d4d8;
+  font-size: 0.98rem;
+  line-height: 1.7;
+}
+
+.lore-survivors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+}
+
+.lore-post-closing {
+  margin: 0;
+  padding: 0.9rem 1.15rem;
+  border-left: 2px solid #d946ef;
+  background: rgba(217, 70, 239, 0.06);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
 /* Timeline */
 .timeline-list {
   display: grid;

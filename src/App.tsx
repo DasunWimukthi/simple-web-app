@@ -3,6 +3,7 @@ import {
   CHAOS_GODS,
   EMPEROR_LORE,
   FACTIONS,
+  FALL_OF_AELDARI_POST,
   TIMELINE,
   type Allegiance,
   type ChaosGod,
@@ -41,6 +42,7 @@ export default function App() {
           <a href="#emperor">Emperor</a>
           <a href="#factions">Factions</a>
           <a href="#chaos-gods">Chaos Gods</a>
+          <a href="#lore">Lore</a>
           <a href="#timeline">Timeline</a>
         </nav>
       </header>
@@ -174,6 +176,35 @@ export default function App() {
               </button>
             ))}
           </div>
+        </section>
+
+        <section className="section" id="lore">
+          <div className="section-header">
+            <div>
+              <span className="eyebrow">{FALL_OF_AELDARI_POST.eyebrow}</span>
+              <h2>{FALL_OF_AELDARI_POST.title}</h2>
+            </div>
+          </div>
+
+          <article className="lore-post">
+            <p className="lore-post-subtitle">{FALL_OF_AELDARI_POST.subtitle}</p>
+            <div className="lore-post-body">
+              {FALL_OF_AELDARI_POST.paragraphs.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+            </div>
+
+            <div className="lore-survivors">
+              {FALL_OF_AELDARI_POST.survivors.map((group) => (
+                <div key={group.name} className="pillar-card">
+                  <h3>{group.name}</h3>
+                  <p>{group.detail}</p>
+                </div>
+              ))}
+            </div>
+
+            <blockquote className="lore-post-closing">{FALL_OF_AELDARI_POST.closing}</blockquote>
+          </article>
         </section>
 
         <section className="section" id="timeline">
