@@ -350,7 +350,6 @@ a {
   border-color: var(--god-accent, var(--gold));
 }
 
-<<<<<<< HEAD
 /* Emperor Section */
 .emperor-layout {
   display: grid;
@@ -442,8 +441,6 @@ a {
   }
 }
 
-=======
->>>>>>> origin/main
 /* Timeline */
 .timeline-list {
   display: grid;

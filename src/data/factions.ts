@@ -164,7 +164,6 @@ export const CHAOS_GODS: ChaosGod[] = [
   },
 ]
 
-<<<<<<< HEAD
 export interface EmperorPillar {
   label: string
   detail: string
@@ -197,5 +196,3 @@ export const EMPEROR_LORE = {
 }
 
 
-=======
->>>>>>> origin/main
